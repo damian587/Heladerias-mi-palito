@@ -1,0 +1,47 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 14px;
+    -fx-background-color: #fff5f3;
+}
+
+.pagina {
+    -fx-padding: 24;
+    -fx-background-color: #fff5f3;
+}
+
+.titulo {
+    -fx-font-size: 29px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #963e60;
+}
+
+.button {
+    -fx-background-color: #a64c70;
+    -fx-text-fill: white;
+    -fx-background-radius: 8;
+    -fx-padding: 9 16;
+}
+
+.button:hover {
+    -fx-background-color: #803653;
+}
+
+.text-field, .combo-box, .date-picker {
+    -fx-background-radius: 6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #d6eee2;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fff1e9;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #a64c70;
+}

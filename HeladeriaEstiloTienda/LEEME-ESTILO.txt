@@ -1,0 +1,1 @@
+Versión de estudio: modelo con constructores, getters y setters tradicionales. Repository sin DAO. Conexión local MySQL root sin contraseña. Se mantienen dos vistas y la lógica de capacidad de la versión anterior. No se ha probado JavaFX ni MySQL.

@@ -1,0 +1,5 @@
+CREATE DATABASE IF NOT EXISTS heladeria_practica CHARACTER SET utf8mb4; USE heladeria_practica;
+CREATE TABLE IF NOT EXISTS trabajador(id INT AUTO_INCREMENT PRIMARY KEY,nombre VARCHAR(100) NOT NULL,apellido VARCHAR(100) NOT NULL,correo VARCHAR(150) NOT NULL UNIQUE,rol ENUM('Administrador','Cajero') NOT NULL);
+CREATE TABLE IF NOT EXISTS control_capacidad(id INT PRIMARY KEY); INSERT IGNORE INTO control_capacidad VALUES(1);
+CREATE TABLE IF NOT EXISTS helado(codigo VARCHAR(8) PRIMARY KEY,nombre VARCHAR(100) NOT NULL,precio INT NOT NULL,tamano ENUM('Pequeño','Mediano','Grande') NOT NULL,fecha DATE NOT NULL,estado ENUM('Disponible','Agotado','Descontinuado') NOT NULL,sabor VARCHAR(150) NOT NULL,trabajador_id INT NOT NULL,tipo ENUM('Máquina','Artesanal') NOT NULL,mezcla ENUM('Simple','Aliado'),chocolate BOOLEAN,bolas INT,base ENUM('Leche','Agua'),envase ENUM('Cono','420 ml','800 ml'),FOREIGN KEY(trabajador_id) REFERENCES trabajador(id),CHECK(precio BETWEEN 1 AND 1000000));
+INSERT IGNORE INTO trabajador(nombre,apellido,correo,rol) VALUES('Ana','Ejemplo','ana@example.test','Cajero'),('Luis','Ejemplo','luis@example.test','Administrador');
