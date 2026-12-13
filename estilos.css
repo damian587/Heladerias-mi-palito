@@ -1,0 +1,19 @@
+.root-pane{-fx-background-color:#fffaf4;-fx-font-family:"Segoe UI","Arial";}
+.header{-fx-background-color:linear-gradient(to right,#df897e,#f1b5a6);-fx-padding:23 30 20 30;}
+.main-title{-fx-font-size:27px;-fx-font-weight:bold;-fx-text-fill:white;}
+.subtitle,.muted{-fx-text-fill:#fff7f2;-fx-font-size:13px;}
+.section-title{-fx-font-size:23px;-fx-font-weight:bold;-fx-text-fill:#563b37;}
+.notice{-fx-background-color:#f8e9e3;-fx-background-radius:10;-fx-padding:18;-fx-text-fill:#684b45;-fx-font-size:16px;}
+.button{-fx-background-radius:8;-fx-padding:9 14;-fx-cursor:hand;}
+.primary-button{-fx-background-color:#bd7167;-fx-text-fill:white;-fx-font-weight:bold;}
+.primary-button:hover{-fx-background-color:#a85d54;}
+.secondary-button{-fx-background-color:#d9eee2;-fx-text-fill:#37624b;-fx-font-weight:bold;}
+.tab-pane .tab-header-area .tab-header-background{-fx-background-color:#f8eee8;}
+.tab-pane .tab{ -fx-background-color:#f0ddd5;}
+.tab-pane .tab:selected{-fx-background-color:#fffaf4;}
+.tab .tab-label{-fx-text-fill:#60453e;-fx-font-weight:bold;}
+.table-view{-fx-background-color:white;-fx-border-color:#eadbd4;-fx-border-radius:8;-fx-background-radius:8;}
+.table-view .column-header-background{-fx-background-color:#f4e4dd;}
+.table-view .column-header .label{-fx-text-fill:#62443d;-fx-font-weight:bold;}
+.text-field,.combo-box{-fx-background-radius:7;-fx-border-radius:7;-fx-border-color:#e6d5ce;-fx-padding:6;}
+.dialog-pane{-fx-background-color:#fffaf4;}
